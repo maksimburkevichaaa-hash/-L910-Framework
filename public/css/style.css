@@ -1,4 +1,4 @@
-/* ===== Кинотеатр «Аврора» — тёмная тема ===== */
+/* ===== Кинотеатр «Голубой шампур» — тёмная тема ===== */
 :root {
   --bg: #0d0f17; --bg2: #151927; --card: #1b2031; --line: #2a3049; --text: #eef0f7; --muted: #8e96b5;
   --accent: #e50914; --accent2: #ff4d5a; --ok: #22c55e; --warn: #f59e0b; --radius: 14px;
@@ -26,7 +26,8 @@ main.container { flex: 1; padding: 22px 0 50px; }
 /* --- шапка --- */
 .topbar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 20px; padding: 12px 24px;
   background: rgba(13, 15, 23, .92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-.logo { font-size: 22px; font-weight: 800; color: var(--text); display: flex; align-items: center; gap: 8px; }
+.logo { font-size: 22px; font-weight: 800; color: var(--text); display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+@media (max-width: 480px) { .logo { font-size: 18px; } .logo small { display: none; } }
 .logo small { font-size: 11px; color: var(--muted); font-weight: 400; text-transform: uppercase; letter-spacing: 2px; margin-top: 6px; }
 .logo-mark { background: var(--accent); color: #fff; width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center; font-size: 14px; }
 .logo:hover { text-decoration: none; }

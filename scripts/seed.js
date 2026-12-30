@@ -84,7 +84,7 @@ const movies = [
   {
     title: 'Осенний вальс', originalTitle: 'Autumn Waltz', genres: ['мелодрама', 'драма'],
     description: 'Пианистка возвращается в родной город, чтобы продать дом бабушки, и встречает человека, с которым двадцать лет назад танцевала на выпускном.',
-    director: 'Елена Минская', cast: ['Дарья Зорина', 'Андрей Кольцов'], country: 'Беларусь',
+    director: 'Елена Озёрная', cast: ['Дарья Зорина', 'Андрей Кольцов'], country: 'Беларусь',
     durationMin: 104, ageRating: '12+', rating: 7.8, releaseDate: '2026-10-30', isPremiere: false, poster: '/img/movie-autumn-waltz.jpg',
   },
 ].map((m, i) => ({ id: i + 1, ...m, trailerUrl: '', editCount: 0, createdAt: iso(now), updatedAt: iso(now) }));
@@ -98,7 +98,7 @@ const schedule = {
 const pad = (n) => String(n).padStart(2, '0');
 const sessions = [];
 let sid = 1;
-const minsk = new Date(now.getTime() + 3 * 3600 * 1000); // дата по Минску
+const minsk = new Date(now.getTime() + 3 * 3600 * 1000); // дата по местному времени (UTC+3)
 for (let day = 0; day < 14; day++) {
   const d = new Date(Date.UTC(minsk.getUTCFullYear(), minsk.getUTCMonth(), minsk.getUTCDate() + day));
   const date = `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}`;

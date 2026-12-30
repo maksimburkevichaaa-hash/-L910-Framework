@@ -8,7 +8,7 @@ module.exports = {
   PUBLIC_DIR: path.join(__dirname, '..', 'public'),
   TOKEN_SECRET: process.env.TOKEN_SECRET || 'l910-cinema-dev-secret-change-me',
   TOKEN_TTL_HOURS: 24,
-  TIMEZONE_OFFSET: '+03:00', // Минск
+  TIMEZONE_OFFSET: '+03:00', // местное время
   MAX_SEATS_PER_BOOKING: 8,
   CANCEL_BEFORE_MIN: 60, // отмена брони не позднее чем за 60 минут до сеанса
   BONUS_PERCENT: 5, // начисление бонусов от суммы заказа

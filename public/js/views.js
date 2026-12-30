@@ -405,7 +405,7 @@ Views.session = async (view, { id }) => {
 function ticketHtml(b) {
   return `<div class="ticket ${b.status === 'cancelled' ? 'cancelled' : ''}">
     <div class="ticket-main">
-      <div class="muted small">Кинотеатр «Аврора» · электронный билет</div>
+      <div class="muted small">Кинотеатр «Голубой шампур» · электронный билет</div>
       <h2>${esc(b.movieTitle)}</h2>
       <div class="ticket-grid">
         <div><small>Дата</small><b>${dateLabel(b.date, { full: true })}</b></div>

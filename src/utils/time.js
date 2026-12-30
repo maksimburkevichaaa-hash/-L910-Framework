@@ -1,6 +1,6 @@
 'use strict';
 
-/** Дата и время по Минску (UTC+3) из ISO-строки */
+/** Местные дата и время (UTC+3) из ISO-строки */
 function local(iso) {
   return new Date(Date.parse(iso) + 3 * 3600e3);
 }

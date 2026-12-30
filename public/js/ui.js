@@ -11,7 +11,7 @@ const MONTHS = ['января', 'февраля', 'марта', 'апреля', 
 const WEEKDAYS = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
 const WEEKDAYS_FULL = ['воскресенье', 'понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота'];
 
-/** Дата YYYY-MM-DD по Минску со сдвигом на n дней */
+/** Дата YYYY-MM-DD (UTC+3) со сдвигом на n дней */
 function minskDate(offsetDays = 0) {
   const d = new Date(Date.now() + 3 * 3600e3 + offsetDays * 86400e3);
   return d.toISOString().slice(0, 10);

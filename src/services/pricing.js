@@ -18,7 +18,7 @@ const round2 = (n) => Math.round(n * 100) / 100;
 /** Коэффициент времени: утро дешевле, вечер выходных дороже */
 function timeCoef(startsAt) {
   const d = new Date(startsAt);
-  // время по Минску (UTC+3)
+  // местное время (UTC+3)
   const local = new Date(d.getTime() + 3 * 3600e3);
   const hour = local.getUTCHours();
   const day = local.getUTCDay(); // 0 — вс, 6 — сб

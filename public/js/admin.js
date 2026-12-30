@@ -122,7 +122,7 @@ Admin.sessions = async (el, query) => {
   const fields = [
     { name: 'movieId', label: 'Фильм', type: 'select', options: movies.items.map((m) => [m.id, m.title]), cast: 'int', required: true },
     { name: 'hallId', label: 'Зал', type: 'select', options: halls.items.map((h) => [h.id, h.name]), cast: 'int', required: true },
-    { name: 'startsAt', label: 'Начало (время Минска)', type: 'datetime', required: true },
+    { name: 'startsAt', label: 'Начало (местное время, UTC+3)', type: 'datetime', required: true },
     { name: 'format', label: 'Формат', type: 'select', options: ['2D', '3D', 'IMAX'], required: true },
     { name: 'basePrice', label: 'Базовая цена, BYN', type: 'number', step: '0.5', required: true },
     { name: 'language', label: 'Язык' },
