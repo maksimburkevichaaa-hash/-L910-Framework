@@ -1,0 +1,17 @@
+{
+  "name": "l910-framework",
+  "version": "1.0.0",
+  "description": "Минималистичный веб-фреймворк для Node.js (аналог Express) и приложение «Афиша кинотеатра» на нём",
+  "main": "framework/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "seed": "node scripts/seed.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["framework", "router", "middleware", "cinema"],
+  "license": "MIT"
+}
