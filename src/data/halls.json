@@ -1,0 +1,189 @@
+[
+  {
+    "id": 1,
+    "name": "Зал 1 «Классика»",
+    "type": "standard",
+    "description": "Большой зал с креслами «Стандарт» и «Комфорт», последний ряд — диваны для двоих.",
+    "isOpen": true,
+    "features": [
+      "Dolby Digital 7.1",
+      "3D",
+      "Кресла с подстаканниками"
+    ],
+    "openedAt": "2019-09-01",
+    "formats": [
+      "2D",
+      "3D"
+    ],
+    "basePrice": 12,
+    "layout": [
+      {
+        "row": 1,
+        "seats": 14,
+        "zone": "standard"
+      },
+      {
+        "row": 2,
+        "seats": 14,
+        "zone": "standard"
+      },
+      {
+        "row": 3,
+        "seats": 14,
+        "zone": "standard"
+      },
+      {
+        "row": 4,
+        "seats": 14,
+        "zone": "comfort"
+      },
+      {
+        "row": 5,
+        "seats": 14,
+        "zone": "comfort"
+      },
+      {
+        "row": 6,
+        "seats": 14,
+        "zone": "comfort"
+      },
+      {
+        "row": 7,
+        "seats": 14,
+        "zone": "comfort"
+      },
+      {
+        "row": 8,
+        "seats": 12,
+        "zone": "vip"
+      },
+      {
+        "row": 9,
+        "seats": 6,
+        "zone": "sofa"
+      }
+    ],
+    "capacity": 116
+  },
+  {
+    "id": 2,
+    "name": "Зал 2 «VIP Lounge»",
+    "type": "vip",
+    "description": "Камерный зал с электрическими креслами-реклайнерами, пледами и обслуживанием у места.",
+    "isOpen": true,
+    "features": [
+      "Реклайнеры",
+      "Пледы",
+      "Обслуживание у места",
+      "Dolby Atmos"
+    ],
+    "openedAt": "2022-03-15",
+    "formats": [
+      "2D"
+    ],
+    "basePrice": 16,
+    "layout": [
+      {
+        "row": 1,
+        "seats": 8,
+        "zone": "comfort"
+      },
+      {
+        "row": 2,
+        "seats": 8,
+        "zone": "comfort"
+      },
+      {
+        "row": 3,
+        "seats": 8,
+        "zone": "vip"
+      },
+      {
+        "row": 4,
+        "seats": 8,
+        "zone": "vip"
+      },
+      {
+        "row": 5,
+        "seats": 8,
+        "zone": "vip"
+      },
+      {
+        "row": 6,
+        "seats": 4,
+        "zone": "sofa"
+      }
+    ],
+    "capacity": 44
+  },
+  {
+    "id": 3,
+    "name": "Зал 3 «IMAX»",
+    "type": "imax",
+    "description": "Экран 22 метра, лазерная проекция и звук IMAX 12.0.",
+    "isOpen": true,
+    "features": [
+      "IMAX Laser",
+      "Экран 22 м",
+      "Звук 12.0"
+    ],
+    "openedAt": "2023-12-01",
+    "formats": [
+      "IMAX"
+    ],
+    "basePrice": 14,
+    "layout": [
+      {
+        "row": 1,
+        "seats": 16,
+        "zone": "standard"
+      },
+      {
+        "row": 2,
+        "seats": 16,
+        "zone": "standard"
+      },
+      {
+        "row": 3,
+        "seats": 16,
+        "zone": "standard"
+      },
+      {
+        "row": 4,
+        "seats": 16,
+        "zone": "comfort"
+      },
+      {
+        "row": 5,
+        "seats": 16,
+        "zone": "comfort"
+      },
+      {
+        "row": 6,
+        "seats": 16,
+        "zone": "comfort"
+      },
+      {
+        "row": 7,
+        "seats": 16,
+        "zone": "comfort"
+      },
+      {
+        "row": 8,
+        "seats": 16,
+        "zone": "comfort"
+      },
+      {
+        "row": 9,
+        "seats": 14,
+        "zone": "vip"
+      },
+      {
+        "row": 10,
+        "seats": 6,
+        "zone": "sofa"
+      }
+    ],
+    "capacity": 148
+  }
+]

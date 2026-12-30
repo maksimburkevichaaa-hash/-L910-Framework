@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "name": "Администратор",
+    "email": "admin@kino.by",
+    "phone": "+375291111111",
+    "passwordHash": "58e4c9ba52de79218acab617916d19ee:82ed16a04e137bd3f0d85692a079c4205b235cb1c55c6ef2d585419accc1792115a1a77511242f1b91f8faa281356b24d90c4b094274477c495462eb1d7804dd",
+    "role": "admin",
+    "isBlocked": false,
+    "bonusPoints": 0,
+    "favorites": [],
+    "createdAt": "2026-12-30T10:02:36.347Z"
+  },
+  {
+    "id": 2,
+    "name": "Иван Петров",
+    "email": "user@kino.by",
+    "phone": "+375292222222",
+    "passwordHash": "a39a171e09aedefcde1775a50f2007c2:35eed23c105c455fad74065a9ae3730f5f2d6ce6e9256b766ffa82ce0664aa3438accdf04a1651b418ff1bf1d7317cc495693ecd4df0e16e4e078937c18b6232",
+    "role": "user",
+    "isBlocked": false,
+    "bonusPoints": 15,
+    "favorites": [
+      1,
+      3
+    ],
+    "createdAt": "2026-12-30T10:02:36.347Z"
+  },
+  {
+    "id": 3,
+    "name": "Мария Сидорова",
+    "email": "maria@kino.by",
+    "phone": "+375293333333",
+    "passwordHash": "4718a309482579ae40f3687c2ee5a1ee:cc8f7d286f37f3c67cbcc34e123f17d8d51c64dd0161499286749a39aa6f8c8298805476ca2a29f2ccce5df6dd4176263be1a20286c2aa4a137f18e492b8f9a7",
+    "role": "user",
+    "isBlocked": false,
+    "bonusPoints": 15,
+    "favorites": [],
+    "createdAt": "2026-12-30T10:02:36.347Z"
+  }
+]

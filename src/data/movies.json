@@ -1,0 +1,163 @@
+[
+  {
+    "id": 1,
+    "title": "Полярная звезда",
+    "originalTitle": "Polaris",
+    "genres": [
+      "фантастика",
+      "драма"
+    ],
+    "description": "Экипаж исследовательской станции на ледяной планете ловит сигнал, который приходит с Земли — из будущего. Чтобы вернуться домой, им придётся довериться звезде, которой нет ни на одной карте.",
+    "director": "Анна Воронцова",
+    "cast": [
+      "Илья Громов",
+      "Мария Светлова",
+      "Даниил Орлов"
+    ],
+    "country": "Беларусь, Россия",
+    "durationMin": 138,
+    "ageRating": "12+",
+    "rating": 8.4,
+    "releaseDate": "2026-12-18",
+    "isPremiere": true,
+    "poster": "/img/movie-polar-star.jpg",
+    "trailerUrl": "",
+    "editCount": 0,
+    "createdAt": "2026-12-30T10:02:36.347Z",
+    "updatedAt": "2026-12-30T10:02:36.347Z"
+  },
+  {
+    "id": 2,
+    "title": "Последний поезд",
+    "originalTitle": "The Last Train",
+    "genres": [
+      "триллер",
+      "детектив"
+    ],
+    "description": "Ночной экспресс, семь пассажиров и одно исчезновение. Следователь в отпуске должен найти преступника до конечной станции.",
+    "director": "Марк Лебедев",
+    "cast": [
+      "Олег Тихонов",
+      "Вера Ланская",
+      "Артём Белов"
+    ],
+    "country": "Россия",
+    "durationMin": 112,
+    "ageRating": "16+",
+    "rating": 7.6,
+    "releaseDate": "2026-11-27",
+    "isPremiere": false,
+    "poster": "/img/movie-last-train.jpg",
+    "trailerUrl": "",
+    "editCount": 0,
+    "createdAt": "2026-12-30T10:02:36.347Z",
+    "updatedAt": "2026-12-30T10:02:36.347Z"
+  },
+  {
+    "id": 3,
+    "title": "Тайна старого маяка",
+    "originalTitle": "The Lighthouse Secret",
+    "genres": [
+      "приключения",
+      "семейный"
+    ],
+    "description": "Трое друзей проводят каникулы у моря и находят в заброшенном маяке карту, нарисованную сто лет назад. Начинается лето, которое они не забудут.",
+    "director": "Сергей Ковалёв",
+    "cast": [
+      "Алиса Миронова",
+      "Тимур Еськов",
+      "Глеб Рудин"
+    ],
+    "country": "Беларусь",
+    "durationMin": 98,
+    "ageRating": "6+",
+    "rating": 7.9,
+    "releaseDate": "2026-12-25",
+    "isPremiere": true,
+    "poster": "/img/movie-lighthouse.jpg",
+    "trailerUrl": "",
+    "editCount": 0,
+    "createdAt": "2026-12-30T10:02:36.347Z",
+    "updatedAt": "2026-12-30T10:02:36.347Z"
+  },
+  {
+    "id": 4,
+    "title": "Лесные хранители",
+    "originalTitle": "Forest Keepers",
+    "genres": [
+      "мультфильм",
+      "семейный",
+      "комедия"
+    ],
+    "description": "Лис Фил, сова Ума и ёжик Пик защищают волшебный лес от жадного застройщика. Анимационная комедия для всей семьи.",
+    "director": "Ольга Карпович",
+    "cast": [
+      "Иван Ургант (голос)",
+      "Полина Гагарина (голос)"
+    ],
+    "country": "Россия",
+    "durationMin": 86,
+    "ageRating": "0+",
+    "rating": 8.1,
+    "releaseDate": "2026-12-20",
+    "isPremiere": false,
+    "poster": "/img/movie-forest-guardians.jpg",
+    "trailerUrl": "",
+    "editCount": 0,
+    "createdAt": "2026-12-30T10:02:36.347Z",
+    "updatedAt": "2026-12-30T10:02:36.347Z"
+  },
+  {
+    "id": 5,
+    "title": "Код «Феникс»",
+    "originalTitle": "Phoenix Code",
+    "genres": [
+      "боевик",
+      "фантастика"
+    ],
+    "description": "Бывший агент спецслужб получает доступ к программе, способной отключить энергосистему мегаполиса. У неё есть одна ночь, чтобы остановить запуск.",
+    "director": "Дмитрий Стрельцов",
+    "cast": [
+      "Екатерина Рай",
+      "Никита Волков",
+      "Игорь Ланин"
+    ],
+    "country": "США, Россия",
+    "durationMin": 126,
+    "ageRating": "16+",
+    "rating": 7.2,
+    "releaseDate": "2026-12-11",
+    "isPremiere": false,
+    "poster": "/img/movie-phoenix-code.jpg",
+    "trailerUrl": "",
+    "editCount": 0,
+    "createdAt": "2026-12-30T10:02:36.347Z",
+    "updatedAt": "2026-12-30T10:02:36.347Z"
+  },
+  {
+    "id": 6,
+    "title": "Осенний вальс",
+    "originalTitle": "Autumn Waltz",
+    "genres": [
+      "мелодрама",
+      "драма"
+    ],
+    "description": "Пианистка возвращается в родной город, чтобы продать дом бабушки, и встречает человека, с которым двадцать лет назад танцевала на выпускном.",
+    "director": "Елена Минская",
+    "cast": [
+      "Дарья Зорина",
+      "Андрей Кольцов"
+    ],
+    "country": "Беларусь",
+    "durationMin": 104,
+    "ageRating": "12+",
+    "rating": 7.8,
+    "releaseDate": "2026-10-30",
+    "isPremiere": false,
+    "poster": "/img/movie-autumn-waltz.jpg",
+    "trailerUrl": "",
+    "editCount": 0,
+    "createdAt": "2026-12-30T10:02:36.347Z",
+    "updatedAt": "2026-12-30T10:02:36.347Z"
+  }
+]

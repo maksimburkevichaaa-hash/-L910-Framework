@@ -1,0 +1,129 @@
+[
+  {
+    "id": 1,
+    "name": "Попкорн солёный, M",
+    "category": "popcorn",
+    "description": "Классический воздушный попкорн с морской солью.",
+    "price": 6.5,
+    "size": "2,5 л",
+    "calories": 420,
+    "inStock": true,
+    "photo": "/img/snack-popcorn-salt.jpg",
+    "tags": [
+      "хит"
+    ],
+    "addedAt": "2026-12-30T10:02:36.347Z",
+    "editCount": 0
+  },
+  {
+    "id": 2,
+    "name": "Попкорн солёный, L",
+    "category": "popcorn",
+    "description": "Большое ведро солёного попкорна — хватит на двоих.",
+    "price": 8.9,
+    "size": "4,5 л",
+    "calories": 760,
+    "inStock": true,
+    "photo": "/img/snack-popcorn-salt.jpg",
+    "tags": [
+      "на двоих"
+    ],
+    "addedAt": "2026-12-30T10:02:36.347Z",
+    "editCount": 0
+  },
+  {
+    "id": 3,
+    "name": "Попкорн карамельный, M",
+    "category": "popcorn",
+    "description": "Хрустящий попкорн в сливочной карамели.",
+    "price": 7.5,
+    "size": "2,5 л",
+    "calories": 540,
+    "inStock": true,
+    "photo": "/img/snack-popcorn-caramel.jpg",
+    "tags": [
+      "сладкое",
+      "хит"
+    ],
+    "addedAt": "2026-12-30T10:02:36.347Z",
+    "editCount": 0
+  },
+  {
+    "id": 4,
+    "name": "Начос с сырным соусом",
+    "category": "food",
+    "description": "Кукурузные чипсы, горячий сырный соус и халапеньо.",
+    "price": 7.9,
+    "size": "150 г",
+    "calories": 480,
+    "inStock": true,
+    "photo": "/img/snack-nachos.jpg",
+    "tags": [
+      "острое"
+    ],
+    "addedAt": "2026-12-30T10:02:36.347Z",
+    "editCount": 0
+  },
+  {
+    "id": 5,
+    "name": "Хот-дог классический",
+    "category": "food",
+    "description": "Сосиска гриль в мягкой булочке, горчица и кетчуп.",
+    "price": 6.9,
+    "size": "180 г",
+    "calories": 390,
+    "inStock": true,
+    "photo": "/img/snack-hotdog.jpg",
+    "tags": [],
+    "addedAt": "2026-12-30T10:02:36.347Z",
+    "editCount": 0
+  },
+  {
+    "id": 6,
+    "name": "Кола со льдом",
+    "category": "drinks",
+    "description": "Освежающая газированная кола.",
+    "price": 4.2,
+    "size": "0,5 л",
+    "calories": 210,
+    "inStock": true,
+    "photo": "/img/snack-cola.jpg",
+    "tags": [],
+    "addedAt": "2026-12-30T10:02:36.347Z",
+    "editCount": 0
+  },
+  {
+    "id": 7,
+    "name": "Молочный коктейль клубничный",
+    "category": "drinks",
+    "description": "Коктейль на пломбире с клубникой и взбитыми сливками.",
+    "price": 6.8,
+    "size": "0,4 л",
+    "calories": 350,
+    "inStock": true,
+    "photo": "/img/snack-milkshake.jpg",
+    "tags": [
+      "сладкое",
+      "новинка"
+    ],
+    "addedAt": "2026-12-30T10:02:36.347Z",
+    "editCount": 0
+  },
+  {
+    "id": 8,
+    "name": "Комбо «Киновечер»",
+    "category": "combo",
+    "description": "Попкорн L и две колы 0,5 л — выгоднее на 3,50 BYN.",
+    "price": 13.9,
+    "size": "набор",
+    "calories": 1180,
+    "inStock": true,
+    "photo": "/img/snack-popcorn-salt.jpg",
+    "tags": [
+      "выгодно",
+      "на двоих"
+    ],
+    "addedAt": "2026-12-30T10:02:36.347Z",
+    "editCount": 0
+  }
+]

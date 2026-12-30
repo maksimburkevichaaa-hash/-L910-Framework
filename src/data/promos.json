@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "code": "STUDENT",
+    "description": "Скидка 15 % на билеты для студентов",
+    "discountPercent": 15,
+    "appliesTo": "tickets",
+    "isActive": true,
+    "validUntil": "2027-06-30",
+    "usageCount": 0,
+    "maxUses": 1000
+  },
+  {
+    "id": 2,
+    "code": "NEWYEAR2027",
+    "description": "Новогодняя скидка 10 % на весь заказ",
+    "discountPercent": 10,
+    "appliesTo": "all",
+    "isActive": true,
+    "validUntil": "2027-01-15",
+    "usageCount": 0,
+    "maxUses": 500
+  },
+  {
+    "id": 3,
+    "code": "POPCORN20",
+    "description": "Скидка 20 % на бар",
+    "discountPercent": 20,
+    "appliesTo": "snacks",
+    "isActive": true,
+    "validUntil": "2027-03-01",
+    "usageCount": 0,
+    "maxUses": 300
+  }
+]
